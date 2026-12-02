@@ -962,11 +962,6 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "유송희",
-              "role": "카페",
-              "isParttimer": false
-            },
-            {
               "name": "임구슬",
               "role": "카페오픈",
               "isParttimer": false
@@ -1152,6 +1147,11 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
+              "name": "유송희",
+              "role": "카페",
+              "isParttimer": false
+            },
+            {
               "name": "임구슬",
               "role": "카페",
               "isParttimer": false
@@ -1179,11 +1179,6 @@ window.SCHEDULE_SHEET_CONFIG = {
             {
               "name": "강세진",
               "role": "근무",
-              "isParttimer": false
-            },
-            {
-              "name": "유송희",
-              "role": "카페",
               "isParttimer": false
             },
             {
@@ -1255,6 +1250,16 @@ window.SCHEDULE_SHEET_CONFIG = {
         },
         {
           "time": "19:30-20:00",
+          "assignments": [
+            {
+              "name": "유송희",
+              "role": "카페",
+              "isParttimer": false
+            }
+          ]
+        },
+        {
+          "time": "20:00-20:30",
           "assignments": [
             {
               "name": "유송희",
@@ -2296,11 +2301,6 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "지소희",
-              "role": "베이커리카페",
-              "isParttimer": false
-            },
-            {
               "name": "김채원",
               "role": "베이커리카페",
               "isParttimer": false
@@ -2323,11 +2323,6 @@ window.SCHEDULE_SHEET_CONFIG = {
             {
               "name": "지유미",
               "role": "인포",
-              "isParttimer": false
-            },
-            {
-              "name": "지소희",
-              "role": "베이커리카페",
               "isParttimer": false
             },
             {
@@ -2354,6 +2349,11 @@ window.SCHEDULE_SHEET_CONFIG = {
               "name": "지유미",
               "role": "인포",
               "isParttimer": false
+            },
+            {
+              "name": "지소희",
+              "role": "카페",
+              "isParttimer": false
             }
           ]
         },
@@ -2373,6 +2373,11 @@ window.SCHEDULE_SHEET_CONFIG = {
             {
               "name": "지유미",
               "role": "인포",
+              "isParttimer": false
+            },
+            {
+              "name": "지소희",
+              "role": "카페",
               "isParttimer": false
             },
             {
@@ -2456,6 +2461,11 @@ window.SCHEDULE_SHEET_CONFIG = {
           "time": "14:00-14:30",
           "assignments": [
             {
+              "name": "유송희",
+              "role": "카페",
+              "isParttimer": false
+            },
+            {
               "name": "김채승",
               "role": "카페",
               "isParttimer": false
@@ -2477,7 +2487,7 @@ window.SCHEDULE_SHEET_CONFIG = {
             },
             {
               "name": "우미덕",
-              "role": "피크지원",
+              "role": "홀케어",
               "isParttimer": false
             },
             {
@@ -2496,6 +2506,11 @@ window.SCHEDULE_SHEET_CONFIG = {
           "time": "14:30-15:00",
           "assignments": [
             {
+              "name": "유송희",
+              "role": "카페",
+              "isParttimer": false
+            },
+            {
               "name": "김채승",
               "role": "카페",
               "isParttimer": false
@@ -2517,7 +2532,7 @@ window.SCHEDULE_SHEET_CONFIG = {
             },
             {
               "name": "우미덕",
-              "role": "피크지원",
+              "role": "홀케어",
               "isParttimer": false
             },
             {
@@ -2536,6 +2551,11 @@ window.SCHEDULE_SHEET_CONFIG = {
           "time": "15:00-15:30",
           "assignments": [
             {
+              "name": "유송희",
+              "role": "카페",
+              "isParttimer": false
+            },
+            {
               "name": "김채승",
               "role": "카페",
               "isParttimer": false
@@ -2557,7 +2577,7 @@ window.SCHEDULE_SHEET_CONFIG = {
             },
             {
               "name": "우미덕",
-              "role": "피크지원",
+              "role": "홀케어",
               "isParttimer": false
             },
             {
@@ -2576,6 +2596,11 @@ window.SCHEDULE_SHEET_CONFIG = {
           "time": "15:30-16:00",
           "assignments": [
             {
+              "name": "유송희",
+              "role": "카페",
+              "isParttimer": false
+            },
+            {
               "name": "김채승",
               "role": "카페",
               "isParttimer": false
@@ -2597,7 +2622,7 @@ window.SCHEDULE_SHEET_CONFIG = {
             },
             {
               "name": "우미덕",
-              "role": "피크지원",
+              "role": "홀케어",
               "isParttimer": false
             },
             {
@@ -2616,6 +2641,11 @@ window.SCHEDULE_SHEET_CONFIG = {
           "time": "16:00-16:30",
           "assignments": [
             {
+              "name": "유송희",
+              "role": "카페",
+              "isParttimer": false
+            },
+            {
               "name": "임구슬",
               "role": "카페",
               "isParttimer": false
@@ -2627,7 +2657,7 @@ window.SCHEDULE_SHEET_CONFIG = {
             },
             {
               "name": "우미덕",
-              "role": "피크지원",
+              "role": "홀케어",
               "isParttimer": false
             }
           ]
@@ -2636,13 +2666,18 @@ window.SCHEDULE_SHEET_CONFIG = {
           "time": "16:30-17:00",
           "assignments": [
             {
+              "name": "유송희",
+              "role": "카페",
+              "isParttimer": false
+            },
+            {
               "name": "임구슬",
               "role": "카페",
               "isParttimer": false
             },
             {
               "name": "우미덕",
-              "role": "피크지원",
+              "role": "홀케어",
               "isParttimer": false
             }
           ]
@@ -2650,6 +2685,11 @@ window.SCHEDULE_SHEET_CONFIG = {
         {
           "time": "17:00-17:30",
           "assignments": [
+            {
+              "name": "유송희",
+              "role": "카페",
+              "isParttimer": false
+            },
             {
               "name": "김채승",
               "role": "카페",
@@ -2665,6 +2705,11 @@ window.SCHEDULE_SHEET_CONFIG = {
         {
           "time": "17:30-18:00",
           "assignments": [
+            {
+              "name": "유송희",
+              "role": "카페",
+              "isParttimer": false
+            },
             {
               "name": "김채승",
               "role": "카페",
@@ -2840,7 +2885,7 @@ window.SCHEDULE_SHEET_CONFIG = {
           "assignments": [
             {
               "name": "강세진",
-              "role": "근무",
+              "role": "이모준비",
               "isParttimer": false
             },
             {
@@ -2870,7 +2915,7 @@ window.SCHEDULE_SHEET_CONFIG = {
           "assignments": [
             {
               "name": "강세진",
-              "role": "근무",
+              "role": "이모준비",
               "isParttimer": false
             },
             {
@@ -2900,7 +2945,7 @@ window.SCHEDULE_SHEET_CONFIG = {
           "assignments": [
             {
               "name": "강세진",
-              "role": "근무",
+              "role": "이모준비",
               "isParttimer": false
             },
             {
@@ -2925,7 +2970,7 @@ window.SCHEDULE_SHEET_CONFIG = {
           "assignments": [
             {
               "name": "강세진",
-              "role": "근무",
+              "role": "이모준비",
               "isParttimer": false
             },
             {
@@ -2949,6 +2994,11 @@ window.SCHEDULE_SHEET_CONFIG = {
           "time": "12:00-12:30",
           "assignments": [
             {
+              "name": "강세진",
+              "role": "놀이/정리",
+              "isParttimer": false
+            },
+            {
               "name": "김채승",
               "role": "카페",
               "isParttimer": false
@@ -2960,7 +3010,7 @@ window.SCHEDULE_SHEET_CONFIG = {
             },
             {
               "name": "지소희",
-              "role": "베이커리카페",
+              "role": "카페",
               "isParttimer": false
             }
           ]
@@ -2985,7 +3035,7 @@ window.SCHEDULE_SHEET_CONFIG = {
             },
             {
               "name": "지소희",
-              "role": "베이커리카페",
+              "role": "카페",
               "isParttimer": false
             },
             {
@@ -3010,6 +3060,11 @@ window.SCHEDULE_SHEET_CONFIG = {
             },
             {
               "name": "김채승",
+              "role": "카페",
+              "isParttimer": false
+            },
+            {
+              "name": "임구슬",
               "role": "카페",
               "isParttimer": false
             },
@@ -3049,6 +3104,11 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
+              "name": "임구슬",
+              "role": "카페",
+              "isParttimer": false
+            },
+            {
               "name": "지유미",
               "role": "인포",
               "isParttimer": false
@@ -3084,13 +3144,18 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
+              "name": "임구슬",
+              "role": "카페",
+              "isParttimer": false
+            },
+            {
               "name": "지유미",
               "role": "인포",
               "isParttimer": false
             },
             {
               "name": "우미덕",
-              "role": "피크지원",
+              "role": "홀케어",
               "isParttimer": false
             },
             {
@@ -3124,13 +3189,18 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
+              "name": "임구슬",
+              "role": "카페",
+              "isParttimer": false
+            },
+            {
               "name": "지유미",
               "role": "인포",
               "isParttimer": false
             },
             {
               "name": "우미덕",
-              "role": "피크지원",
+              "role": "홀케어",
               "isParttimer": false
             },
             {
@@ -3164,13 +3234,18 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
+              "name": "임구슬",
+              "role": "카페",
+              "isParttimer": false
+            },
+            {
               "name": "지유미",
               "role": "인포",
               "isParttimer": false
             },
             {
               "name": "우미덕",
-              "role": "피크지원",
+              "role": "홀케어",
               "isParttimer": false
             },
             {
@@ -3204,13 +3279,18 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
+              "name": "임구슬",
+              "role": "카페",
+              "isParttimer": false
+            },
+            {
               "name": "지유미",
               "role": "인포",
               "isParttimer": false
             },
             {
               "name": "우미덕",
-              "role": "피크지원",
+              "role": "홀케어",
               "isParttimer": false
             },
             {
@@ -3239,8 +3319,13 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
+              "name": "임구슬",
+              "role": "카페",
+              "isParttimer": false
+            },
+            {
               "name": "우미덕",
-              "role": "피크지원",
+              "role": "홀케어",
               "isParttimer": false
             }
           ]
@@ -3249,18 +3334,18 @@ window.SCHEDULE_SHEET_CONFIG = {
           "time": "16:30-17:00",
           "assignments": [
             {
-              "name": "강세진",
-              "role": "근무",
-              "isParttimer": false
-            },
-            {
               "name": "유송희",
               "role": "카페",
               "isParttimer": false
             },
             {
+              "name": "임구슬",
+              "role": "카페",
+              "isParttimer": false
+            },
+            {
               "name": "우미덕",
-              "role": "피크지원",
+              "role": "홀케어",
               "isParttimer": false
             }
           ]
@@ -5467,7 +5552,7 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "김채원p [가안]",
+              "name": "김채원",
               "role": "베이커리카페",
               "isParttimer": false
             }
@@ -5482,7 +5567,7 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "김채원p [가안]",
+              "name": "김채원",
               "role": "베이커리카페",
               "isParttimer": false
             }
@@ -5497,7 +5582,7 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "김채원p [가안]",
+              "name": "김채원",
               "role": "베이커리카페",
               "isParttimer": false
             }
@@ -5512,7 +5597,7 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "김채원p [가안]",
+              "name": "김채원",
               "role": "베이커리카페",
               "isParttimer": false
             }
@@ -5532,7 +5617,7 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "김채원p [가안]",
+              "name": "김채원",
               "role": "베이커리카페",
               "isParttimer": false
             }
@@ -5552,7 +5637,7 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "김채원p [가안]",
+              "name": "김채원",
               "role": "베이커리카페",
               "isParttimer": false
             }
@@ -5567,12 +5652,12 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "유정찬p 이모농장",
+              "name": "유정찬",
               "role": "이모준비",
               "isParttimer": false
             },
             {
-              "name": "지유미p [가안]",
+              "name": "지유미",
               "role": "인포",
               "isParttimer": false
             },
@@ -5582,7 +5667,7 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "김채원p [가안]",
+              "name": "김채원",
               "role": "베이커리카페",
               "isParttimer": false
             }
@@ -5597,12 +5682,12 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "유정찬p 이모농장",
+              "name": "유정찬",
               "role": "이모1부",
               "isParttimer": false
             },
             {
-              "name": "지유미p [가안]",
+              "name": "지유미",
               "role": "인포",
               "isParttimer": false
             },
@@ -5612,7 +5697,7 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "김채원p [가안]",
+              "name": "김채원",
               "role": "베이커리카페",
               "isParttimer": false
             }
@@ -5627,12 +5712,12 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "유정찬p 이모농장",
+              "name": "유정찬",
               "role": "이모1부",
               "isParttimer": false
             },
             {
-              "name": "지유미p [가안]",
+              "name": "지유미",
               "role": "인포",
               "isParttimer": false
             },
@@ -5642,7 +5727,7 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "김채원p [가안]",
+              "name": "김채원",
               "role": "베이커리카페",
               "isParttimer": false
             }
@@ -5657,12 +5742,12 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "유정찬p 이모농장",
+              "name": "유정찬",
               "role": "이모1부",
               "isParttimer": false
             },
             {
-              "name": "지유미p [가안]",
+              "name": "지유미",
               "role": "인포",
               "isParttimer": false
             },
@@ -5672,7 +5757,7 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "김채원p [가안]",
+              "name": "김채원",
               "role": "베이커리카페",
               "isParttimer": false
             }
@@ -5687,12 +5772,12 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "유정찬p 이모농장",
+              "name": "유정찬",
               "role": "놀이/정리",
               "isParttimer": false
             },
             {
-              "name": "지유미p [가안]",
+              "name": "지유미",
               "role": "인포",
               "isParttimer": false
             },
@@ -5717,7 +5802,7 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "지유미p [가안]",
+              "name": "지유미",
               "role": "인포",
               "isParttimer": false
             },
@@ -5727,7 +5812,7 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "김채원p [가안]",
+              "name": "김채원",
               "role": "카페",
               "isParttimer": false
             }
@@ -5747,17 +5832,17 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "유정찬p 이모농장",
+              "name": "유정찬",
               "role": "이모2부",
               "isParttimer": false
             },
             {
-              "name": "지유미p [가안]",
+              "name": "지유미",
               "role": "인포",
               "isParttimer": false
             },
             {
-              "name": "김채원p [가안]",
+              "name": "김채원",
               "role": "카페",
               "isParttimer": false
             }
@@ -5777,17 +5862,17 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "유정찬p 이모농장",
+              "name": "유정찬",
               "role": "이모2부",
               "isParttimer": false
             },
             {
-              "name": "지유미p [가안]",
+              "name": "지유미",
               "role": "인포",
               "isParttimer": false
             },
             {
-              "name": "김채원p [가안]",
+              "name": "김채원",
               "role": "카페",
               "isParttimer": false
             }
@@ -5807,22 +5892,22 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "유정찬p 이모농장",
+              "name": "유정찬",
               "role": "이모2부",
               "isParttimer": false
             },
             {
-              "name": "지유미p [가안]",
+              "name": "지유미",
               "role": "인포",
               "isParttimer": false
             },
             {
-              "name": "우미덕p [가안]",
-              "role": "피크지원",
+              "name": "우미덕",
+              "role": "홀케어",
               "isParttimer": false
             },
             {
-              "name": "김채원p [가안]",
+              "name": "김채원",
               "role": "카페",
               "isParttimer": false
             }
@@ -5842,22 +5927,22 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "유정찬p 이모농장",
+              "name": "유정찬",
               "role": "이모2부",
               "isParttimer": false
             },
             {
-              "name": "지유미p [가안]",
+              "name": "지유미",
               "role": "인포",
               "isParttimer": false
             },
             {
-              "name": "우미덕p [가안]",
-              "role": "피크지원",
+              "name": "우미덕",
+              "role": "홀케어",
               "isParttimer": false
             },
             {
-              "name": "김채원p [가안]",
+              "name": "김채원",
               "role": "카페",
               "isParttimer": false
             }
@@ -5877,22 +5962,22 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "유정찬p 이모농장",
+              "name": "유정찬",
               "role": "이모3부",
               "isParttimer": false
             },
             {
-              "name": "지유미p [가안]",
+              "name": "지유미",
               "role": "인포",
               "isParttimer": false
             },
             {
-              "name": "우미덕p [가안]",
-              "role": "피크지원",
+              "name": "우미덕",
+              "role": "홀케어",
               "isParttimer": false
             },
             {
-              "name": "김채원p [가안]",
+              "name": "김채원",
               "role": "놀이/정리",
               "isParttimer": false
             }
@@ -5912,22 +5997,22 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "유정찬p 이모농장",
+              "name": "유정찬",
               "role": "이모3부",
               "isParttimer": false
             },
             {
-              "name": "지유미p [가안]",
+              "name": "지유미",
               "role": "인포",
               "isParttimer": false
             },
             {
-              "name": "우미덕p [가안]",
-              "role": "피크지원",
+              "name": "우미덕",
+              "role": "홀케어",
               "isParttimer": false
             },
             {
-              "name": "김채원p [가안]",
+              "name": "김채원",
               "role": "놀이/정리",
               "isParttimer": false
             }
@@ -5947,13 +6032,13 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "유정찬p 이모농장",
+              "name": "유정찬",
               "role": "이모3부",
               "isParttimer": false
             },
             {
-              "name": "우미덕p [가안]",
-              "role": "피크지원",
+              "name": "우미덕",
+              "role": "홀케어",
               "isParttimer": false
             }
           ]
@@ -5967,8 +6052,8 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "우미덕p [가안]",
-              "role": "피크지원",
+              "name": "우미덕",
+              "role": "홀케어",
               "isParttimer": false
             }
           ]
@@ -6065,7 +6150,7 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "김채원p [가안]",
+              "name": "김채원",
               "role": "베이커리카페",
               "isParttimer": false
             }
@@ -6080,7 +6165,7 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "김채원p [가안]",
+              "name": "김채원",
               "role": "베이커리카페",
               "isParttimer": false
             }
@@ -6095,7 +6180,7 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "김채원p [가안]",
+              "name": "김채원",
               "role": "베이커리카페",
               "isParttimer": false
             }
@@ -6110,7 +6195,7 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "김채원p [가안]",
+              "name": "김채원",
               "role": "베이커리카페",
               "isParttimer": false
             }
@@ -6130,7 +6215,7 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "김채원p [가안]",
+              "name": "김채원",
               "role": "베이커리카페",
               "isParttimer": false
             }
@@ -6150,7 +6235,7 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "김채원p [가안]",
+              "name": "김채원",
               "role": "베이커리카페",
               "isParttimer": false
             }
@@ -6170,12 +6255,12 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "유정찬p 이모농장",
+              "name": "유정찬",
               "role": "이모준비",
               "isParttimer": false
             },
             {
-              "name": "지유미p [가안]",
+              "name": "지유미",
               "role": "인포",
               "isParttimer": false
             },
@@ -6185,7 +6270,7 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "김채원p [가안]",
+              "name": "김채원",
               "role": "베이커리카페",
               "isParttimer": false
             }
@@ -6205,12 +6290,12 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "유정찬p 이모농장",
+              "name": "유정찬",
               "role": "이모1부",
               "isParttimer": false
             },
             {
-              "name": "지유미p [가안]",
+              "name": "지유미",
               "role": "인포",
               "isParttimer": false
             },
@@ -6220,7 +6305,7 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "김채원p [가안]",
+              "name": "김채원",
               "role": "베이커리카페",
               "isParttimer": false
             }
@@ -6240,12 +6325,12 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "유정찬p 이모농장",
+              "name": "유정찬",
               "role": "이모1부",
               "isParttimer": false
             },
             {
-              "name": "지유미p [가안]",
+              "name": "지유미",
               "role": "인포",
               "isParttimer": false
             },
@@ -6255,7 +6340,7 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "김채원p [가안]",
+              "name": "김채원",
               "role": "베이커리카페",
               "isParttimer": false
             }
@@ -6275,12 +6360,12 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "유정찬p 이모농장",
+              "name": "유정찬",
               "role": "이모1부",
               "isParttimer": false
             },
             {
-              "name": "지유미p [가안]",
+              "name": "지유미",
               "role": "인포",
               "isParttimer": false
             },
@@ -6290,7 +6375,7 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "김채원p [가안]",
+              "name": "김채원",
               "role": "베이커리카페",
               "isParttimer": false
             }
@@ -6305,12 +6390,12 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "유정찬p 이모농장",
+              "name": "유정찬",
               "role": "놀이/정리",
               "isParttimer": false
             },
             {
-              "name": "지유미p [가안]",
+              "name": "지유미",
               "role": "인포",
               "isParttimer": false
             },
@@ -6335,7 +6420,7 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "지유미p [가안]",
+              "name": "지유미",
               "role": "인포",
               "isParttimer": false
             },
@@ -6345,7 +6430,7 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "김채원p [가안]",
+              "name": "김채원",
               "role": "장작",
               "isParttimer": false
             }
@@ -6370,17 +6455,17 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "유정찬p 이모농장",
+              "name": "유정찬",
               "role": "이모2부",
               "isParttimer": false
             },
             {
-              "name": "지유미p [가안]",
+              "name": "지유미",
               "role": "인포",
               "isParttimer": false
             },
             {
-              "name": "김채원p [가안]",
+              "name": "김채원",
               "role": "장작",
               "isParttimer": false
             }
@@ -6405,17 +6490,17 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "유정찬p 이모농장",
+              "name": "유정찬",
               "role": "이모2부",
               "isParttimer": false
             },
             {
-              "name": "지유미p [가안]",
+              "name": "지유미",
               "role": "인포",
               "isParttimer": false
             },
             {
-              "name": "김채원p [가안]",
+              "name": "김채원",
               "role": "장작",
               "isParttimer": false
             }
@@ -6440,22 +6525,22 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "유정찬p 이모농장",
+              "name": "유정찬",
               "role": "이모2부",
               "isParttimer": false
             },
             {
-              "name": "지유미p [가안]",
+              "name": "지유미",
               "role": "인포",
               "isParttimer": false
             },
             {
-              "name": "우미덕p [가안]",
+              "name": "우미덕",
               "role": "피크지원",
               "isParttimer": false
             },
             {
-              "name": "김채원p [가안]",
+              "name": "김채원",
               "role": "장작",
               "isParttimer": false
             }
@@ -6480,22 +6565,22 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "유정찬p 이모농장",
+              "name": "유정찬",
               "role": "이모2부",
               "isParttimer": false
             },
             {
-              "name": "지유미p [가안]",
+              "name": "지유미",
               "role": "인포",
               "isParttimer": false
             },
             {
-              "name": "우미덕p [가안]",
+              "name": "우미덕",
               "role": "피크지원",
               "isParttimer": false
             },
             {
-              "name": "김채원p [가안]",
+              "name": "김채원",
               "role": "장작",
               "isParttimer": false
             }
@@ -6520,22 +6605,22 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "유정찬p 이모농장",
+              "name": "유정찬",
               "role": "이모3부",
               "isParttimer": false
             },
             {
-              "name": "지유미p [가안]",
+              "name": "지유미",
               "role": "인포",
               "isParttimer": false
             },
             {
-              "name": "우미덕p [가안]",
+              "name": "우미덕",
               "role": "피크지원",
               "isParttimer": false
             },
             {
-              "name": "김채원p [가안]",
+              "name": "김채원",
               "role": "놀이/정리",
               "isParttimer": false
             }
@@ -6560,22 +6645,22 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "유정찬p 이모농장",
+              "name": "유정찬",
               "role": "이모3부",
               "isParttimer": false
             },
             {
-              "name": "지유미p [가안]",
+              "name": "지유미",
               "role": "인포",
               "isParttimer": false
             },
             {
-              "name": "우미덕p [가안]",
+              "name": "우미덕",
               "role": "피크지원",
               "isParttimer": false
             },
             {
-              "name": "김채원p [가안]",
+              "name": "김채원",
               "role": "놀이/정리",
               "isParttimer": false
             }
@@ -6600,12 +6685,12 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "유정찬p 이모농장",
+              "name": "유정찬",
               "role": "이모3부",
               "isParttimer": false
             },
             {
-              "name": "우미덕p [가안]",
+              "name": "우미덕",
               "role": "피크지원",
               "isParttimer": false
             }
@@ -6625,7 +6710,7 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "우미덕p [가안]",
+              "name": "우미덕",
               "role": "피크지원",
               "isParttimer": false
             }
