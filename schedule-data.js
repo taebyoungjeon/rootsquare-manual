@@ -2231,7 +2231,7 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "유정찬 이모농장",
+              "name": "유정찬",
               "role": "이모준비",
               "isParttimer": false
             },
@@ -2261,7 +2261,7 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "유정찬 이모농장",
+              "name": "유정찬",
               "role": "이모1부",
               "isParttimer": false
             },
@@ -2291,7 +2291,7 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "유정찬 이모농장",
+              "name": "유정찬",
               "role": "이모1부",
               "isParttimer": false
             },
@@ -2316,7 +2316,7 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "유정찬 이모농장",
+              "name": "유정찬",
               "role": "이모1부",
               "isParttimer": false
             },
@@ -2341,7 +2341,7 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "유정찬 이모농장",
+              "name": "유정찬",
               "role": "놀이/정리",
               "isParttimer": false
             },
@@ -2352,7 +2352,7 @@ window.SCHEDULE_SHEET_CONFIG = {
             },
             {
               "name": "지소희",
-              "role": "카페",
+              "role": "베이커리카페",
               "isParttimer": false
             }
           ]
@@ -2377,7 +2377,7 @@ window.SCHEDULE_SHEET_CONFIG = {
             },
             {
               "name": "지소희",
-              "role": "카페",
+              "role": "베이커리카페",
               "isParttimer": false
             },
             {
@@ -2401,8 +2401,8 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "유정찬 이모농장",
-              "role": "이모2부",
+              "name": "유정찬",
+              "role": "(단체)",
               "isParttimer": false
             },
             {
@@ -2436,7 +2436,7 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "유정찬 이모농장",
+              "name": "유정찬",
               "role": "이모2부",
               "isParttimer": false
             },
@@ -2476,7 +2476,7 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "유정찬 이모농장",
+              "name": "유정찬",
               "role": "이모2부",
               "isParttimer": false
             },
@@ -2521,7 +2521,7 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "유정찬 이모농장",
+              "name": "유정찬",
               "role": "이모2부",
               "isParttimer": false
             },
@@ -2566,7 +2566,7 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "유정찬 이모농장",
+              "name": "유정찬",
               "role": "이모3부",
               "isParttimer": false
             },
@@ -2611,7 +2611,7 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "유정찬 이모농장",
+              "name": "유정찬",
               "role": "이모3부",
               "isParttimer": false
             },
@@ -2651,7 +2651,7 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "유정찬 이모농장",
+              "name": "유정찬",
               "role": "이모3부",
               "isParttimer": false
             },
@@ -3010,7 +3010,7 @@ window.SCHEDULE_SHEET_CONFIG = {
             },
             {
               "name": "지소희",
-              "role": "카페",
+              "role": "베이커리카페",
               "isParttimer": false
             }
           ]
@@ -3035,7 +3035,7 @@ window.SCHEDULE_SHEET_CONFIG = {
             },
             {
               "name": "지소희",
-              "role": "카페",
+              "role": "베이커리카페",
               "isParttimer": false
             },
             {
@@ -3120,7 +3120,7 @@ window.SCHEDULE_SHEET_CONFIG = {
             },
             {
               "name": "김채원",
-              "role": "장작",
+              "role": "홀케어",
               "isParttimer": false
             }
           ]
@@ -3165,7 +3165,7 @@ window.SCHEDULE_SHEET_CONFIG = {
             },
             {
               "name": "김채원",
-              "role": "장작",
+              "role": "홀케어",
               "isParttimer": false
             }
           ]
@@ -3300,7 +3300,7 @@ window.SCHEDULE_SHEET_CONFIG = {
             },
             {
               "name": "김채원",
-              "role": "장작",
+              "role": "홀케어",
               "isParttimer": false
             }
           ]
@@ -3362,6 +3362,11 @@ window.SCHEDULE_SHEET_CONFIG = {
               "name": "김채승",
               "role": "카페",
               "isParttimer": false
+            },
+            {
+              "name": "임구슬",
+              "role": "카페",
+              "isParttimer": false
             }
           ]
         },
@@ -3370,11 +3375,16 @@ window.SCHEDULE_SHEET_CONFIG = {
           "assignments": [
             {
               "name": "유송희",
-              "role": "카페",
+              "role": "놀이/정리",
               "isParttimer": false
             },
             {
               "name": "김채승",
+              "role": "카페",
+              "isParttimer": false
+            },
+            {
+              "name": "임구슬",
               "role": "카페",
               "isParttimer": false
             }
