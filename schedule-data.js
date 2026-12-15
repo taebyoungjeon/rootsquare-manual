@@ -963,7 +963,7 @@ window.SCHEDULE_SHEET_CONFIG = {
             },
             {
               "name": "지다윤",
-              "role": "입사",
+              "role": "오티",
               "isParttimer": false
             }
           ]
@@ -1481,7 +1481,7 @@ window.SCHEDULE_SHEET_CONFIG = {
             },
             {
               "name": "지다윤",
-              "role": "(교육)",
+              "role": "카페",
               "isParttimer": false
             },
             {
@@ -1501,7 +1501,7 @@ window.SCHEDULE_SHEET_CONFIG = {
             },
             {
               "name": "지다윤",
-              "role": "오티",
+              "role": "카페",
               "isParttimer": false
             },
             {
@@ -1526,7 +1526,7 @@ window.SCHEDULE_SHEET_CONFIG = {
             },
             {
               "name": "지다윤",
-              "role": "오티",
+              "role": "카페",
               "isParttimer": false
             },
             {
@@ -1556,7 +1556,7 @@ window.SCHEDULE_SHEET_CONFIG = {
             },
             {
               "name": "지다윤",
-              "role": "오티",
+              "role": "카페",
               "isParttimer": false
             },
             {
@@ -1586,7 +1586,7 @@ window.SCHEDULE_SHEET_CONFIG = {
             },
             {
               "name": "지다윤",
-              "role": "오티",
+              "role": "카페",
               "isParttimer": false
             },
             {
@@ -1616,7 +1616,7 @@ window.SCHEDULE_SHEET_CONFIG = {
             },
             {
               "name": "지다윤",
-              "role": "오티",
+              "role": "카페",
               "isParttimer": false
             }
           ]
@@ -1641,7 +1641,7 @@ window.SCHEDULE_SHEET_CONFIG = {
             },
             {
               "name": "지다윤",
-              "role": "오티",
+              "role": "카페",
               "isParttimer": false
             }
           ]
@@ -1666,7 +1666,7 @@ window.SCHEDULE_SHEET_CONFIG = {
             },
             {
               "name": "지다윤",
-              "role": "오티",
+              "role": "카페",
               "isParttimer": false
             }
           ]
@@ -1971,6 +1971,11 @@ window.SCHEDULE_SHEET_CONFIG = {
               "name": "유송희",
               "role": "카페",
               "isParttimer": false
+            },
+            {
+              "name": "김채승",
+              "role": "카페오픈",
+              "isParttimer": false
             }
           ]
         },
@@ -1980,6 +1985,11 @@ window.SCHEDULE_SHEET_CONFIG = {
             {
               "name": "유송희",
               "role": "카페",
+              "isParttimer": false
+            },
+            {
+              "name": "김채승",
+              "role": "카페오픈",
               "isParttimer": false
             },
             {
@@ -1999,7 +2009,7 @@ window.SCHEDULE_SHEET_CONFIG = {
             },
             {
               "name": "김채승",
-              "role": "카페",
+              "role": "카페오픈",
               "isParttimer": false
             },
             {
@@ -2024,7 +2034,7 @@ window.SCHEDULE_SHEET_CONFIG = {
             },
             {
               "name": "김채승",
-              "role": "카페",
+              "role": "카페오픈",
               "isParttimer": false
             },
             {
@@ -2049,7 +2059,7 @@ window.SCHEDULE_SHEET_CONFIG = {
             },
             {
               "name": "김채승",
-              "role": "카페",
+              "role": "카페오픈",
               "isParttimer": false
             },
             {
@@ -2073,11 +2083,6 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
-              "name": "김채승",
-              "role": "카페",
-              "isParttimer": false
-            },
-            {
               "name": "지다윤",
               "role": "카페",
               "isParttimer": false
@@ -2094,11 +2099,6 @@ window.SCHEDULE_SHEET_CONFIG = {
           "assignments": [
             {
               "name": "유송희",
-              "role": "카페",
-              "isParttimer": false
-            },
-            {
-              "name": "김채승",
               "role": "카페",
               "isParttimer": false
             },
@@ -3138,6 +3138,11 @@ window.SCHEDULE_SHEET_CONFIG = {
         {
           "time": "09:30-10:00",
           "assignments": [
+            {
+              "name": "강세진",
+              "role": "근무",
+              "isParttimer": false
+            },
             {
               "name": "임구슬",
               "role": "카페오픈",
@@ -6119,6 +6124,11 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
+              "name": "고유민",
+              "role": "근무",
+              "isParttimer": false
+            },
+            {
               "name": "지유미p [가안]",
               "role": "인포",
               "isParttimer": false
@@ -6145,6 +6155,11 @@ window.SCHEDULE_SHEET_CONFIG = {
             },
             {
               "name": "이예원",
+              "role": "근무",
+              "isParttimer": false
+            },
+            {
+              "name": "고유민",
               "role": "근무",
               "isParttimer": false
             },
@@ -6189,6 +6204,11 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
+              "name": "고유민",
+              "role": "근무",
+              "isParttimer": false
+            },
+            {
               "name": "지유미p [가안]",
               "role": "인포",
               "isParttimer": false
@@ -6215,6 +6235,11 @@ window.SCHEDULE_SHEET_CONFIG = {
             },
             {
               "name": "이예원",
+              "role": "근무",
+              "isParttimer": false
+            },
+            {
+              "name": "고유민",
               "role": "근무",
               "isParttimer": false
             },
@@ -6246,6 +6271,11 @@ window.SCHEDULE_SHEET_CONFIG = {
             {
               "name": "이예원",
               "role": "놀이/정리",
+              "isParttimer": false
+            },
+            {
+              "name": "고유민",
+              "role": "근무",
               "isParttimer": false
             },
             {
@@ -6281,6 +6311,11 @@ window.SCHEDULE_SHEET_CONFIG = {
             {
               "name": "지다윤",
               "role": "카페",
+              "isParttimer": false
+            },
+            {
+              "name": "고유민",
+              "role": "근무",
               "isParttimer": false
             },
             {
@@ -6324,6 +6359,11 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
+              "name": "고유민",
+              "role": "근무",
+              "isParttimer": false
+            },
+            {
               "name": "지유미p [가안]",
               "role": "인포",
               "isParttimer": false
@@ -6359,6 +6399,11 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
+              "name": "고유민",
+              "role": "근무",
+              "isParttimer": false
+            },
+            {
               "name": "지유미p [가안]",
               "role": "인포",
               "isParttimer": false
@@ -6390,6 +6435,11 @@ window.SCHEDULE_SHEET_CONFIG = {
             },
             {
               "name": "이예원",
+              "role": "근무",
+              "isParttimer": false
+            },
+            {
+              "name": "고유민",
               "role": "근무",
               "isParttimer": false
             },
@@ -6434,6 +6484,11 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
+              "name": "고유민",
+              "role": "근무",
+              "isParttimer": false
+            },
+            {
               "name": "지유미p [가안]",
               "role": "인포",
               "isParttimer": false
@@ -6474,6 +6529,11 @@ window.SCHEDULE_SHEET_CONFIG = {
               "isParttimer": false
             },
             {
+              "name": "고유민",
+              "role": "근무",
+              "isParttimer": false
+            },
+            {
               "name": "지유미p [가안]",
               "role": "인포",
               "isParttimer": false
@@ -6505,6 +6565,11 @@ window.SCHEDULE_SHEET_CONFIG = {
             },
             {
               "name": "이예원",
+              "role": "근무",
+              "isParttimer": false
+            },
+            {
+              "name": "고유민",
               "role": "근무",
               "isParttimer": false
             },
