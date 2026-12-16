@@ -76,10 +76,12 @@ const DAILY_CHECKLISTS = {
     items: [
       { text: "북카페 옆문을 열었습니다.", important: true },
       { text: "작주온 문을 열었습니다.", important: true },
-      { text: "북카페 에어컨 번호를 확인했습니다.", important: true },
+      { text: "북카페 에어컨/히터 번호를 확인했습니다.", important: true },
       { text: "야외 음악은 11시 이후 재생 기준을 확인했습니다.", important: true },
       { text: "스템가든/북카페 홀과 야외 테이블 상태를 확인했습니다.", important: false },
-      { text: "주말 손님이 적을 때 인포메이션 또는 스마트팜 앞 안내 근무 기준을 확인했습니다.", important: false }
+      { text: "주말 손님이 적을 때 인포메이션 또는 스마트팜 앞 안내 근무 기준을 확인했습니다.", important: false },
+      { text: "POP(리뷰이벤트, 이달의 디저트/음료)를 게시했습니다.", important: true },
+      { text: "택배보관실에서 택배를 확인하고 냉장고 및 창고에 정리했습니다.", important: true }
     ]
   },
   close: {
@@ -90,38 +92,33 @@ const DAILY_CHECKLISTS = {
       { text: "야외 음악, 조명, 냉난방 종료 상태를 확인했습니다.", important: true },
       { text: "우유 냉장고와 베이스 잔량을 확인했습니다.", important: false },
       { text: "다음 날 소모품과 오픈 준비 상태를 확인했습니다.", important: false },
+      { text: "택배보관실에서 택배를 확인하고 냉장고 및 창고에 정리했습니다.", important: false },
       { text: "특이사항이 있으면 메모 또는 직원에게 공유했습니다.", important: false }
     ]
   }
 };
 
 const DEFAULT_INVENTORY_ITEMS = [
-  { name: "아이스크림", category: "유제품", unit: "팩", min: 6, weekendMin: 15, note: "새 제품 재고수량 기준. 기계 안 수량은 제외" },
-  { name: "눈꽃 베이스", category: "베이스", unit: "피처", min: 1, weekendMin: 3 },
+  { name: "아이스크림", category: "유제품", unit: "팩", min: 6, weekendMin: 15, note: "여름 기준 · 새 제품만 집계, 기계 안 수량 제외" },
   { name: "쌀크림 베이스", category: "베이스", unit: "피처", min: 1, weekendMin: 3 },
   { name: "딸기 베이스", category: "베이스", unit: "피처", min: 1, weekendMin: 3 },
   { name: "말차 베이스", category: "베이스", unit: "피처", min: 1, weekendMin: 1 },
   { name: "토마토 과일", category: "과일", unit: "컵", min: 15, weekendMin: 30 },
-  { name: "케일키위바나나 과일", category: "과일", unit: "통", min: 4, weekendMin: 8, note: "케일 0통, 키위 0통, 바나나 0통" },
-  { name: "복숭아 베이스 (농축액)", category: "베이스", unit: "통", min: 2, weekendMin: 2 },
-  { name: "복숭아 과일 (냉동)", category: "과일", unit: "팩", min: 4, weekendMin: 6 },
-  { name: "블루베리 베이스 (리플잼)", category: "베이스", unit: "팩", min: 2, weekendMin: 2 },
-  { name: "요거트 파우더", category: "파우더", unit: "팩", min: 2, weekendMin: 4 },
+  { name: "케일", category: "과일", unit: "통", min: 2, weekendMin: 5 },
+  { name: "키위", category: "과일", unit: "통", min: 1, weekendMin: 3 },
+  { name: "바나나", category: "과일", unit: "통", min: 1, weekendMin: 2 },
+  { name: "블루베리 베이스 (리플잼)", category: "베이스", unit: "팩", min: 1, weekendMin: 2 },
+  { name: "요거트 파우더", category: "파우더", unit: "팩", min: 1, weekendMin: 2 },
   { name: "청포도 베이스", category: "베이스", unit: "피처", min: 1, weekendMin: 2 },
   { name: "초콜렛밀크 베이스", category: "베이스", unit: "피처", min: 1, weekendMin: 1 },
+  { name: "딥초코 베이스", category: "베이스", unit: "통", min: 1, weekendMin: 2 },
+  { name: "고구마 베이스", category: "베이스", unit: "통", min: 1, weekendMin: 2 },
   { name: "감귤생강 베이스", category: "베이스", unit: "피처", min: 1, weekendMin: 2 },
-  { name: "허니자몽 베이스", category: "베이스", unit: "피처", min: 1, weekendMin: 2 },
+  { name: "허니자몽 베이스", category: "베이스", unit: "피처", min: 0.5, weekendMin: 1 },
   { name: "애플레몬 베이스", category: "베이스", unit: "피처", min: 1, weekendMin: 2 },
-  { name: "패션후르츠 베이스", category: "베이스", unit: "피처", min: 1, weekendMin: 2 },
+  { name: "패션후르츠 베이스", category: "베이스", unit: "피처", min: 0.5, weekendMin: 1 },
   { name: "ABC주스 베이스", category: "베이스", unit: "피처", min: 1, weekendMin: 2 }
 ];
-
-const INVENTORY_THRESHOLD_OVERRIDES = {
-  "쌀크림 베이스": { weekendMin: 3 },
-  "딸기 베이스": { weekendMin: 3 },
-  "복숭아 베이스 (농축액)": { weekendMin: 2 },
-  "블루베리 베이스 (리플잼)": { weekendMin: 2 }
-};
 
 const SCHEDULED_TODAY_NOTICES = [
   {
@@ -1181,17 +1178,14 @@ function applyChecklistConfig(config) {
   if (Array.isArray(config?.inventory) && config.inventory.length) {
     inventoryItems = config.inventory
       .filter((item) => item?.name)
-      .map((item) => {
-        const override = INVENTORY_THRESHOLD_OVERRIDES[item.name] || {};
-        return {
-          name: item.name,
-          category: item.category || "재고",
-          unit: item.unit || "개",
-          min: Number(override.min ?? item.min),
-          weekendMin: Number(override.weekendMin ?? item.weekendMin),
-          note: item.note || ""
-        };
-      });
+      .map((item) => ({
+        name: item.name,
+        category: item.category || "재고",
+        unit: item.unit || "개",
+        min: Number(item.min),
+        weekendMin: Number(item.weekendMin),
+        note: item.note || ""
+      }));
     changed = true;
   }
 

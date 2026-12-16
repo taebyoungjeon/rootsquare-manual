@@ -1,65 +1,61 @@
-const RECIPE_UPDATED = "2026-06-10";
+const RECIPE_UPDATED = "2026-12-15";
 
 const DRINK_RECIPE_ROWS = [
   ["drink-recipe-hot-americano", "HOT", "커피", "아메리카노", ["물 220 G", "에스프레소 2 샷"]],
   ["drink-recipe-hot-cafe-latte", "HOT", "커피", "카페라떼", ["에스프레소 2 샷", "스팀우유 220 G"]],
   ["drink-recipe-hot-vanilla-latte", "HOT", "커피", "바닐라라떼", ["바닐라파우더 1.5 스푼", "에스프레소 2 샷", "스팀우유 200"]],
-  ["drink-recipe-hot-rice-cream-latte", "HOT", "커피", "라이스 크림라떼", ["얼음 6 EA", "우유 120 G", "에스프레소 2 샷", "쌀크림베이스 80 G", "데코크로칸트 5 G"]],
   ["drink-recipe-hot-caramel-macchiato", "HOT", "커피", "카라멜마끼아또", ["카라멜소스 40 G", "바닐라시럽 1 P", "에스프레소 2 샷", "스팀우유 200 G", "카라멜드리즐 15 G"]],
-  ["drink-recipe-iced-affogato", "ICED", "커피", "아포카토 *티라미수 잔 사용", ["아이스크림 2.5 바퀴", "롤리폴리 1 ea", "다이제 소량", "카카오파우더 덮을정도", "에스프레소 2 샷"]],
+  ["drink-recipe-togo-rice-cream-latte", "TO-GO", "커피", "라이스 크림라떼 (테이크아웃)", ["얼음 6 EA", "우유 120 G", "에스프레소 2 샷", "쌀크림베이스 70 G", "데코크로칸트 5 G"]],
+  ["drink-recipe-iced-agjak-latte", "ICED", "커피", "아그작라떼 (시즌)", ["얼음 8부", "우유 190 G", "비정제설탕 10 G", "펄슈가 2 G", "소금 한꼬집", "에스프레소 2 샷"]],
   ["drink-recipe-iced-americano", "ICED", "커피", "아메리카노", ["물 200 G", "얼음 8부", "에스프레소 2 샷"]],
   ["drink-recipe-iced-cafe-latte", "ICED", "커피", "카페라떼", ["우유 200 G", "얼음 8부", "에스프레소 2 샷"]],
   ["drink-recipe-iced-vanilla-latte", "ICED", "커피", "바닐라라떼", ["바닐라시럽 1 P", "바닐라파우더 1(고봉) 스푼", "에스프레소 2 샷", "우유 170 G", "얼음 가득"]],
+  ["drink-recipe-iced-caramel-macchiato", "ICED", "커피", "카라멜마끼아또", ["카라멜소스 50 G", "에스프레소 2 샷", "우유 200 G", "얼음 8부", "우유폼 덮을정도", "카라멜드리즐 15 G"]],
   ["drink-recipe-iced-rice-cream-latte", "ICED", "커피", "라이스 크림라떼 (매장용)", ["얼음 4 EA", "우유 120 G", "에스프레소 2 샷", "쌀크림베이스 80 G", "데코크로칸트 2 G"]],
   ["drink-recipe-iced-icecream-latte", "ICED", "커피", "아이스크림라떼", ["우유 60 G", "얼음 3~4 EA", "아이스크림 80 G", "에스프레소 2 샷"]],
-  ["drink-recipe-iced-caramel-macchiato", "ICED", "커피", "카라멜마끼아또", ["카라멜소스 50 G", "에스프레소 2 샷", "우유 200 G", "얼음 8부", "우유폼", "카라멜드리즐 15 G"]],
-  ["drink-recipe-iced-coldbrew", "ICED", "커피", "콜드브루", ["물 200 G", "원액 80 G", "얼음 가득"]],
-  ["drink-recipe-iced-dolce-coldbrew", "ICED", "커피", "돌체 콜드브루", ["라떼베이스 160 G", "원액 80 G", "얼음 4 EA"]],
+  ["drink-recipe-iced-affogato", "ICED", "커피", "아포가토 *티라미수 잔 사용", ["아이스크림 2.5 바퀴", "롤리폴리 1 EA", "다이제 30 G", "카카오파우더 덮을정도", "에스프레소(따로) 2 샷"]],
   ["drink-recipe-hot-matcha-latte", "HOT", "논커피", "말차라떼", ["말차베이스 50 G", "스팀우유 9부", "우유폼 가릴정도"]],
+  ["drink-recipe-hot-deep-chocolate", "HOT", "논커피", "딥초코", ["초코베이스 100 G", "스팀우유 200 G", "발로나파우더 1 G"]],
   ["drink-recipe-hot-chocolate-milk", "HOT", "논커피", "초콜릿밀크", ["초코베이스 100 G", "스팀우유 9부", "우유폼 가릴정도", "데코 크런치 5 G"]],
-  ["drink-recipe-hot-earlgrey-yuja-tea", "HOT", "논커피", "얼그레이유자티", ["유자청 2 스푼", "바스푼 20CC 사용 (최소 90g이상)", "얼그레이티백 1 EA", "물 230 G", "데코(민트, 레몬) 1 EA"]],
   ["drink-recipe-hot-honey-grapefruit-black-tea", "HOT", "논커피", "허니자몽블랙티", ["허자블 베이스 50 G", "물 220 G", "데코 (로즈마리) 1 EA"]],
-  ["drink-recipe-hot-red-fruits-tea", "HOT", "논커피", "레드후르츠티", ["애플시럽 20 G", "슈가시럽 1 P", "레몬주스 10 G", "레드티백 1 EA", "물 220 G", "데코 (민트, 레몬S) 1 EA"]],
+  ["drink-recipe-hot-yuja-mint-tea", "HOT", "논커피", "유자민트티", ["유자청 60 G", "레몬주스 5 G", "설탕시럽 5 G", "페퍼민트 티백 1 EA", "뜨거운 물 가득", "데코(민트/타임+레몬S) 1 EA"]],
   ["drink-recipe-hot-tangerine-ginger-tea", "HOT", "논커피", "감귤생강차", ["감귤생강청 55 G", "(청에들어간)레몬 1 EA", "물 220 G", "데코 (대추칩) 2~3 EA", "데코 (로즈마리, 시나몬스틱) 1 EA"]],
   ["drink-recipe-hot-chamomile-tea", "HOT", "논커피", "캐모마일티", ["티백 1 EA", "물 260 G"]],
   ["drink-recipe-iced-peach-smoothie", "ICED", "논커피", "복숭아 스무디", ["냉동복숭아 110 G", "복숭아베이스 70 G", "사이다 190 G", "얼음 200 G", "소금 반꼬집", "데코 (타임) 1 EA"]],
-  ["drink-recipe-iced-house-kombucha", "ICED", "논커피", "하우스 콤부차", ["콤부차 200 G", "얼음 가득", "데코 (민트) 1 EA"]],
-  ["drink-recipe-iced-mojito-kombucha", "ICED", "논커피", "모히또 콤부차", ["콤부차 220 G", "민트 시럽 30 G", "얼음 가득", "데코 (민트, 청귤칩) 1 EA"]],
-  ["drink-recipe-iced-cherry-pomegranate-ade", "ICED", "논커피", "체리석류에이드", ["체리청 60 G", "석류초 30 G", "얼음 가득", "탄산수 1 EA", "데코 (민트, 레몬) 1 EA"]],
   ["drink-recipe-iced-kale-kiwi-banana-juice", "ICED", "논커피", "케일키위바나나주스", ["케일 20 G", "물 160 G", "설탕시럽 30 G", "얼음 40 G", "레몬주스 3 G", "바나나 50 G", "키위 80 G", "키위 제외한 나머지 블렌더 10초 갈아주기 > 키위 넣고 2초씩 끊어서 갈아주기(3-5번)"]],
+  ["drink-recipe-iced-tomato-juice", "ICED", "논커피", "토마토주스", ["토마토 300 G", "꿀 30 G", "레몬주스 10 G", "얼음 80 G", "데코(로즈마리) 1 EA", "블렌더에 전부 넣고 10초 갈아주기"]],
+  ["drink-recipe-iced-abc-juice", "ICED", "논커피", "ABC주스", ["ABC원액 150 G", "얼음 가득", "물 100 G", "데코 타임 1 EA"]],
   ["drink-recipe-iced-matcha-latte", "ICED", "논커피", "말차라떼", ["얼음 가득", "우유 220 G", "말차베이스 50 G"]],
+  ["drink-recipe-iced-deep-chocolate", "ICED", "논커피", "딥초코", ["초코베이스 80 G", "우유 140 G", "발로나파우더 1 G"]],
   ["drink-recipe-iced-chocolate-milk", "ICED", "논커피", "초콜릿밀크", ["초코베이스 90 G", "우유 200 G", "얼음 9부", "데코 크런치 5 G"]],
   ["drink-recipe-iced-strawberry-latte", "ICED", "논커피", "딸기라떼", ["딸기베이스 150 G", "우유 150 G", "얼음 가득", "데코 (민트or타임) 1 EA"]],
   ["drink-recipe-iced-strawberry-icecream", "ICED", "논커피", "딸기 아이스크림", ["아이스크림 2.5 바퀴", "딸기베이스 50 G", "데코(딸기, 민트) 1 EA"]],
-  ["drink-recipe-iced-earlgrey-yuja-tea", "ICED", "논커피", "얼그레이유자티", ["유자청 2 스푼", "바스푼 20CC 사용 (최소 90g이상)", "뜨거운물 소량 녹이기", "얼그레이티베이스 7부", "얼음 가득", "데코 (민트, 레몬) 1 EA"]],
   ["drink-recipe-iced-honey-grapefruit-black-tea", "ICED", "논커피", "허니자몽블랙티", ["허자블 베이스 60 G", "물 210 G", "얼음 가득", "데코 (로즈마리) 1 EA"]],
-  ["drink-recipe-iced-red-fruits-tea", "ICED", "논커피", "레드후르츠티", ["애플시럽 25 G", "슈가시럽 2.5 P", "레몬주스 20 G", "레드티베이스 210 G", "얼음 가득", "데코(민트, 레몬S) 1 EA"]],
-  ["drink-recipe-iced-tangerine-ginger-tea", "ICED", "논커피", "감귤생강차", ["감귤생강청 75 G", "(청에들어간)레몬 1 EA", "뜨거운물 소량 녹이기", "물 190 G", "얼음 가득", "데코 (대추칩) 2~3 EA", "데코 (로즈마리, 시나몬스틱) 1 EA"]],
+  ["drink-recipe-iced-yuja-mint-tea", "ICED", "논커피", "유자민트티", ["유자청 70 G", "레몬주스 10 G", "설탕시럽 5 G", "페퍼민트 티백 1 EA", "뜨거운물 소량 1-2분", "얼음 가득", "데코(민트/타임+레몬S) 1 EA"]],
+  ["drink-recipe-iced-tangerine-ginger-tea", "ICED", "논커피", "감귤생강차", ["감귤생강청 75 G", "(청에들어간)레몬 1 EA", "뜨거운물 소량", "물 190 G", "얼음 가득", "데코 (대추칩) 2~3 EA", "데코 (로즈마리, 시나몬스틱) 1 EA"]],
   ["drink-recipe-iced-chamomile-tea", "ICED", "논커피", "캐모마일티", ["티백 1 EA", "뜨거운물 3부", "얼음 가득"]],
   ["drink-recipe-iced-blueberry-yogurt-smoothie", "ICED", "논커피", "블루베리 요거트 스무디", ["요거트파우더 50 G", "블루베리 리플잼 50 G", "우유 120 G", "얼음 270 G", "데코 (타임) 1 EA"]],
   ["drink-recipe-iced-green-grape-ade", "ICED", "논커피", "청포도에이드", ["청포도베이스 50 G", "사이다 1 EA", "얼음 가득", "데코 (민트or타임) 1 EA"]],
   ["drink-recipe-iced-passionfruit-ade", "ICED", "논커피", "패션후르츠에이드", ["패션베이스 70 G", "코코팜 20 G", "얼음 가득", "탄산수 1 EA", "데코 (타임) 1 EA"]],
-  ["drink-recipe-iced-lime-mint-ade", "ICED", "논커피", "라임민트에이드", ["라임청 35 G", "모히또시럽 2.5 펌프", "레몬주스 5 G", "얼음 가득", "탄산수 1 EA", "데코 (민트, 청귤칩) 1 EA"]],
-  ["drink-recipe-iced-apple-lemon-ade", "ICED", "논커피", "애플레몬에이드", ["애플레몬청 70 G", "청에있는 레몬 2 EA", "레몬주스 10 G", "탄산수 1 EA", "데코 (민트, 레몬) 1 EA"]],
-  ["drink-recipe-iced-tomato-juice", "ICED", "논커피", "토마토주스", ["토마토 300 G", "꿀 30 G", "레몬주스 10 G", "얼음 80 G", "데코(로즈마리) 1 EA", "블렌더에 전부 넣고 10초 갈아주기"]]
+  ["drink-recipe-iced-apple-lemon-ade", "ICED", "논커피", "애플레몬에이드", ["애플레몬청 70 G", "청에있는 레몬 2 EA", "레몬주스 10 G", "탄산수 1 EA", "데코 (민트, 레몬) 1 EA"]]
 ];
 
 const BASE_RECIPE_ROWS = [
   ["base-recipe-sugar-syrup", "슈가시럽 기준", ["슈가시럽 1펌프당 10g"]],
   ["base-recipe-honey-grapefruit-black-tea", "허니자몽블랙티 베이스", ["1배합", "허니자몽 800 G", "레드톡톡 800 G", "블랙티시럽 600 G"]],
   ["base-recipe-passionfruit", "패션후르츠 베이스", ["오스터버그 패션크러쉬 2 KG", "흥국 리얼베이스 패션후르츠 1 KG", "슈가시럽 250 G"]],
-  ["base-recipe-chocolate", "초코 베이스", ["블렌더 mix", "파우더 750 G", "뜨거운물 1100 G", "슈가시럽 150 G"]],
+  ["base-recipe-deep-chocolate", "딥초코 베이스", ["블렌더 mix", "발로나파우더 400 G", "뜨거운물 720 G", "테너초콜릿베이스 800 G"]],
+  ["base-recipe-chocolate", "초코 베이스 (어린이용)", ["블렌더 mix", "파우더 750 G", "뜨거운물 1100 G", "슈가시럽 150 G"]],
   ["base-recipe-rice-cream", "쌀 크림 베이스 (1배합기준)", ["블렌더 mix (2분)", "HOPLA(생크림) 500 G", "우유 800 G", "까로망 쌀파우더 400 G", "슈가시럽 100 G"]],
   ["base-recipe-matcha", "말차 베이스", ["블렌더 mix", "첫물말차파우더 750 G", "우지마차파우더 200 G", "뜨거운 물 1100 G"]],
-  ["base-recipe-latte", "라떼 베이스", ["블렌더 mix", "우유 1000 G", "연유 100 G", "전지분유 100 G", "설탕시럽 30 G", "갈고난 후 1시간 뒤 위에 뜬 거품 버리기"]],
-  ["base-recipe-snow-bingsu", "눈꽃빙수 베이스", ["4배합", "물 880 G", "우유 600 G", "연유 320 G", "생크림 200 G"]],
+  ["base-recipe-abc-juice", "ABC주스 (5배합)", ["블렌더 mix", "사과주스원액 850 G", "당근 225 G", "비트 50 G", "설탕시럽 25 G", "레몬주스 25 G", "입자가 곱게 갈릴 정도로 MIX > 피처에 담을 때 한번 걸러주세요"]],
+  ["base-recipe-snow-bingsu", "눈꽃빙수 베이스", ["4배합", "물 880 G", "우유 600 G", "연유 320 G"]],
   ["base-recipe-strawberry-1", "딸기베이스 (생딸기+가당딸기) 1", ["블렌더 mix", "가당딸기(물제외) 3 P", "생딸기 700 G", "슈가시럽 180 G", "레몬즙 170 G"]],
   ["base-recipe-strawberry-2", "딸기베이스 (생딸기+가당딸기) 2", ["블렌더 mix", "가당딸기 1 P", "생딸기 1500 G", "슈가시럽 350 G", "레몬즙 170 G"]],
   ["base-recipe-strawberry-only", "딸기베이스 (ONLY 가당딸기)", ["블렌더 mix", "가당딸기(물제외) 4 P", "슈가시럽 150 G", "레몬즙 180 G"]],
   ["base-recipe-apple-lemon", "애플레몬청", ["fill", "사과청 2 KG", "레몬슬라이스 1.5 KG", "설탕 1.6 KG", "레몬주스 800 G"]],
   ["base-recipe-tangerine-ginger", "감귤생강청 (1배합)", ["fill", "생강청 1050 G", "감귤청 600 G", "레몬슬라이스 30 EA", "시나몬파우더 1 G"]],
-  ["base-recipe-earlgrey", "얼그레이 베이스", ["얼그레이 티백 7 ea", "뜨거운 물로 우리고 식은 다음에 사용"]],
-  ["base-recipe-condensed-milk", "연유 베이스", ["3배합", "우유 450 G", "연유 600 G", "홉라 100 G"]]
+  ["base-recipe-condensed-milk", "연유 베이스", ["3배합", "우유 450 G", "연유 600 G", "홉라 100 G", "생크림 200 G"]]
 ];
 
 const DESSERT_RECIPE_ROWS = [
@@ -89,7 +85,7 @@ function toRecipeManual(row, category, owner, sourceNote) {
     title,
     summary: isDrink ? `${section} ${tempOrTitle} 음료 제조 기준입니다.` : `${title} 제조 기준입니다.`,
     tags,
-    updated: RECIPE_UPDATED,
+    updated: category === "dessertRecipe" ? "2026-06-10" : RECIPE_UPDATED,
     owner,
     steps,
     checklist: steps.slice(0, Math.min(5, steps.length)),
@@ -98,7 +94,7 @@ function toRecipeManual(row, category, owner, sourceNote) {
 }
 
 MANUALS.push(
-  ...DRINK_RECIPE_ROWS.map((row) => toRecipeManual(row, "drinkRecipe", "바 담당자", "260610_카페레시피.xlsx 기준으로 정리했습니다.")),
-  ...BASE_RECIPE_ROWS.map((row) => toRecipeManual(row, "baseRecipe", "바 담당자", "260610_카페레시피.xlsx의 BASE 시트 기준으로 정리했습니다.")),
+  ...DRINK_RECIPE_ROWS.map((row) => toRecipeManual(row, "drinkRecipe", "바 담당자", "261215 카페레시피.xlsx 기준으로 정리했습니다.")),
+  ...BASE_RECIPE_ROWS.map((row) => toRecipeManual(row, "baseRecipe", "바 담당자", "261215 카페레시피.xlsx의 BASE 시트 기준으로 정리했습니다.")),
   ...DESSERT_RECIPE_ROWS.map((row) => toRecipeManual(row, "dessertRecipe", "베이커리 담당자", "제공된 HWP 레시피 파일 기준으로 정리했습니다."))
 );
