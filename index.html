@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>루트스퀘어 운영 매뉴얼</title>
-  <link rel="stylesheet" href="styles.css?v=20260711-article-list-collapse">
+  <link rel="stylesheet" href="styles.css?v=20261216-handover">
 </head>
 <body>
   <header class="topbar">
@@ -93,6 +93,14 @@
           </div>
         </div>
         <a class="daily-manage-link" id="daily-manage-link" href="https://docs.google.com/spreadsheets/d/1PDUafhnQVo9Mour8NO37KApuAreHvZLYaLrZlh8gnuw/edit?gid=1897809790#gid=1897809790" target="_blank" rel="noopener">체크리스트 항목 관리</a>
+        <section id="closing-stock" aria-labelledby="closing-title" hidden>
+          <div class="closing-heading">
+            <h3 id="closing-title">전날 마감 재고 <time></time></h3>
+            <button type="button" aria-controls="closing-list" hidden></button>
+          </div>
+          <p role="status"></p>
+          <ul id="closing-list"></ul>
+        </section>
         <form id="daily-check-form" class="daily-check-form">
           <label class="daily-name-field">
             <span>담당자 이름</span>
@@ -194,6 +202,6 @@
     window.TODAY_NOTICE_MANAGE_URL = "https://docs.google.com/spreadsheets/d/1PDUafhnQVo9Mour8NO37KApuAreHvZLYaLrZlh8gnuw/edit#gid=0";
     window.INVENTORY_MANAGE_URL = "https://docs.google.com/spreadsheets/d/1PDUafhnQVo9Mour8NO37KApuAreHvZLYaLrZlh8gnuw/edit#gid=0";
   </script>
-  <script src="app.js?v=20260901-abc-juice-inventory"></script>
+  <script src="app.js?v=20261216-handover"></script>
 </body>
 </html>

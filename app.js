@@ -1003,8 +1003,86 @@ function renderInventoryCollapseState() {
   inventoryCollapseToggleEl.textContent = isInventoryExpanded ? "재고 체크 접기" : "재고 체크 열기";
 }
 
+const closingStock = document.querySelector("#closing-stock");
+const closingDate = new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Seoul" });
+const yesterdayKey = () => closingDate.format(new Date(Date.now() - 86400000));
+
+function showClosingItems(items) {
+  const list = closingStock.querySelector("ul");
+  const button = closingStock.querySelector("button");
+  const order = ["부족", "주의", "미입력", "충분"];
+  const sorted = order.flatMap(status => items.filter(item => item.status === status));
+  if (sorted.length !== items.length) throw new Error("재고 상태 오류");
+  const count = status => sorted.filter(item => item.status === status).length;
+  const preview = Math.max(3, count("부족"));
+  closingStock.querySelector("p").textContent = sorted.length
+    ? ["전체 " + sorted.length + "개", ...order.map(s => s + " " + count(s))].join(" · ")
+    : "전날 제출된 마감 재고가 없습니다.";
+
+  function display(expanded) {
+    button.hidden = sorted.length <= preview;
+    button.textContent = expanded ? "접기" : "전체 보기";
+    button.setAttribute("aria-expanded", String(expanded));
+    button.onclick = () => display(!expanded);
+    list.innerHTML = (expanded ? sorted : sorted.slice(0, preview)).map(item => `
+      <li>${escapeHtml(item.name)}
+        <b>${escapeHtml(item.quantity || "-")}</b>
+        <span data-status="${item.status}">${item.status}</span>
+      </li>`).join("");
+  }
+  display(false);
+}
+
+async function loadClosingStock(force = false) {
+  if (!closingStock) return;
+  closingStock.hidden = activeDailyCheckType !== "open";
+  const date = yesterdayKey();
+  const time = closingStock.querySelector("time");
+  if (closingStock.hidden || (!force && time.dateTime === date)) return;
+  time.dateTime = date;
+  time.textContent = date.slice(5).replace("-", "/");
+  const button = closingStock.querySelector("button");
+  const message = closingStock.querySelector("p");
+  button.hidden = true;
+  button.onclick = null;
+  button.removeAttribute("aria-expanded");
+  closingStock.querySelector("ul").replaceChildren();
+  message.textContent = "마감 재고를 불러오는 중입니다.";
+  try {
+    const result = await loadJsonp(window.CHECKLIST_SUBMIT_URL, "yesterdayInventory", 15000);
+    if (time.dateTime !== date) return;
+    if (date !== yesterdayKey()) return loadClosingStock();
+    if (!result?.ok || result.date !== date || !Array.isArray(result.items)) {
+      throw new Error("전날 재고 응답 오류");
+    }
+    showClosingItems(result.items);
+  } catch {
+    if (time.dateTime !== date) return;
+    message.textContent = "마감 재고를 불러오지 못했습니다.";
+    button.textContent = "다시 시도";
+    button.onclick = () => loadClosingStock(true);
+    button.hidden = false;
+  }
+}
+
+// Refresh an overnight tab without reloading the page or resetting form inputs.
+function scheduleClosingStock() {
+  loadClosingStock();
+  const midnight = Date.parse(yesterdayKey() + "T00:00:00+09:00") + 2 * 86400000;
+  window.setTimeout(scheduleClosingStock, Math.max(1000, midnight - Date.now() + 100));
+}
+
+if (closingStock) {
+  scheduleClosingStock();
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden) loadClosingStock();
+  });
+  window.addEventListener("pageshow", () => loadClosingStock());
+}
+
 function renderDailyChecklist() {
   if (!dailyCheckItemsEl) return;
+  loadClosingStock();
 
   const checklist = DAILY_CHECKLISTS[activeDailyCheckType];
   const state = readDailyCheckState(activeDailyCheckType);
@@ -1047,7 +1125,7 @@ function renderDailyChecklist() {
   );
 }
 
-function loadJsonp(url, action = "config") {
+function loadJsonp(url, action = "config", timeout = 5000) {
   return new Promise((resolve, reject) => {
     const callbackName = `rootsquareChecklistCallback_${Date.now()}_${Math.random().toString(36).slice(2)}`;
     const script = document.createElement("script");
@@ -1056,7 +1134,7 @@ function loadJsonp(url, action = "config") {
       delete window[callbackName];
       script.remove();
       reject(new Error("관리 데이터 응답 시간이 초과되었습니다."));
-    }, 5000);
+    }, timeout);
 
     window[callbackName] = (data) => {
       window.clearTimeout(timeoutId);

@@ -428,6 +428,80 @@ h1 {
   background: #e3ebda;
 }
 
+#closing-stock {
+  border-block: 1px solid var(--line);
+  padding: 12px 0;
+}
+
+.closing-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+}
+
+.closing-heading h3 {
+  margin: 0;
+  color: var(--green-strong);
+  font-size: 17px;
+}
+
+.closing-heading time,
+#closing-stock p {
+  color: #655f54;
+  font-size: 13px;
+  font-weight: 500;
+  margin: 4px 0;
+}
+
+.closing-heading button {
+  color: var(--green-strong);
+  background: transparent;
+  padding: 8px 0;
+  border: 0;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+#closing-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  column-gap: 22px;
+  font-size: 14px;
+}
+
+#closing-list li {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 1fr auto 52px;
+  gap: 8px;
+  overflow-wrap: anywhere;
+  padding: 8px 0;
+  border-bottom: 1px solid #eee9df;
+}
+
+#closing-list b { font-variant-numeric: tabular-nums; }
+#closing-list span {
+  color: var(--green-strong);
+  background: #edf1e7;
+  text-align: center;
+  font-weight: 700;
+  font-size: 12px;
+  padding: 4px 0;
+  border-radius: 5px;
+}
+
+#closing-list [data-status="부족"] { background: #f8eee7; color: #9d2f22; }
+#closing-list [data-status="주의"] { background: #f8efd9; color: #805119; }
+#closing-list [data-status="미입력"] { background: #f1eee7; color: #655f54; }
+
 .daily-check-form {
   display: grid;
   gap: 12px;

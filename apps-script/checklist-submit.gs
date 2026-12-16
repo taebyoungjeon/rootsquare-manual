@@ -63,9 +63,55 @@ const DEFAULT_INVENTORY_ITEMS = [
   ["베이스", 18, "ABC주스 베이스", "피처", 1, 2, "Y", ""]
 ];
 
+function getYesterdayInventory() {
+  const date = Utilities.formatDate(new Date(Date.now() - 86400000), TIMEZONE, "yyyy-MM-dd");
+  const book = SpreadsheetApp.getActiveSpreadsheet();
+  const sheet = book.getSheetByName(INVENTORY_LOG_SHEET_NAME);
+  if (!sheet || !book.getSheetByName(INVENTORY_CONFIG_SHEET_NAME)) return { ok: false };
+
+  const catalog = new Map(getInventoryConfig().map(item => [item.name, item.unit]));
+  const items = [];
+  const seen = new Set();
+  let batch = null;
+
+  // Rows are appended together per submission. Never fill gaps from an older batch.
+  for (let end = sheet.getLastRow(); end > 1;) {
+    const start = Math.max(2, end - 99);
+    const rows = sheet.getRange(start, 1, end - start + 1, 10).getDisplayValues();
+    for (const row of rows.reverse()) {
+      const [day, time, staff, name, , raw, unit, , , label] = row;
+      if (batch === null) {
+        if (day !== date) continue;
+        batch = { time, staff };
+      }
+      if (day !== date || time !== batch.time || staff !== batch.staff || seen.has(name)) {
+        return { ok: true, date, items: items.reverse() };
+      }
+      seen.add(name);
+      if (!catalog.has(name) || catalog.get(name) !== unit) continue;
+      const value = raw.trim().replace(/\s*\/\s*/g, "/");
+      const valid = /^(?:\d+\.?\d*|\.\d+)(?:\/\d+)?$/.test(value) && !/\/0+$/.test(value);
+      const status = valid && ["부족", "주의", "충분"].includes(label) ? label : "미입력";
+      items.push({ name, quantity: status === "미입력" ? "" : value + unit, status });
+    }
+    end = start - 1;
+  }
+  return { ok: true, date, items: items.reverse() };
+}
+
 function doGet(e) {
   const action = e && e.parameter ? e.parameter.action : "";
   const callback = e && e.parameter ? e.parameter.callback : "";
+
+  if (action === "yesterdayInventory") {
+    let data;
+    try {
+      data = getYesterdayInventory();
+    } catch (error) {
+      data = { ok: false };
+    }
+    return callback ? jsonpResponse(callback, data) : jsonResponse(data);
+  }
 
   if (action === "config") {
     const data = {
