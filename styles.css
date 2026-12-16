@@ -430,7 +430,8 @@ h1 {
 
 #closing-stock {
   border-block: 1px solid var(--line);
-  padding: 12px 0;
+  /* Keep stock values and controls clear of the floating shortcuts. */
+  padding: 12px 32px 12px 0;
 }
 
 .closing-heading {
